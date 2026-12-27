@@ -1,14 +1,13 @@
-﻿using MoniPet.Models;
-using MoniPet.PageModels;
+﻿using MoniPet.ViewModels;
 
-namespace MoniPet.Pages
+namespace MoniPet
 {
     public partial class MainPage : ContentPage
     {
-        public MainPage(MainPageModel model)
+        public MainPage(MainViewModel viewModel)
         {
             InitializeComponent();
-            BindingContext = model;
+            BindingContext = viewModel;
         }
     }
 }
